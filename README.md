@@ -2,7 +2,7 @@
 
 
 ### How to Run Tests
-
+```bash
 ## Apply migration
 python manage.py makemigrations
 python manage.py migrate
